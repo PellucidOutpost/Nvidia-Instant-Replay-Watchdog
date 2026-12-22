@@ -1,0 +1,6 @@
+# Runtime files written next to the app
+watcher.log
+watcher.log.old
+exe-errors.log
+program.off
+voice-clips.off
